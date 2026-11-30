@@ -1,0 +1,11 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset (279 MB, above GitHub's 100 MB limit) and assignment statement
+*.csv
+*.pdf
+
+# macOS
+.DS_Store
